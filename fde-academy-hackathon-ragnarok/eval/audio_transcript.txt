@@ -1,0 +1,28 @@
+language=en duration=79.6s
+[  0.00 ->   2.64] Thank you for calling Lanesur General Insurance.
+[  3.76 ->   5.44] This call is recorded for quality.
+[  6.42 ->   7.38] My name is Priya.
+[  8.34 ->   9.56] How can I help you today?
+[ 11.10 ->  11.72] Hi Priya.
+[ 12.64 ->  13.76] This is Rajesh Mehta.
+[ 14.50 ->  16.28] I'm calling about my car claim.
+[ 17.22 ->  22.30] The claim number is CL260003158.
+[ 23.98 ->  25.74] Thank you, Mr. Mehta.
+[ 26.66 ->  29.04] Could you confirm the registration number of the vehicle?
+[ 33.60 ->  34.16] MH01FL3631.
+[ 35.16 ->  36.28] It's a tatinexin.
+[ 37.44 ->  38.00] Thank you.
+[ 38.82 ->  39.88] I can see the claim.
+[ 40.82 ->  42.86] It has been assessed and is waiting for approval.
+[ 44.24 ->  46.18] It has been waiting since September.
+[ 47.16 ->  48.42] Nobody calls me back.
+[ 49.24 ->  51.88] I want to make a formal complaint about this delay.
+[ 53.22 ->  56.16] I am sorry about the delay, Mr. Mehta.
+[ 56.84 ->  59.52] I have registered your complaint on this call today.
+[ 60.00 ->  61.96] Wednesday, the 9th of December.
+[ 62.88 ->  66.74] The grievance team will contact you within the timelines in our grievance policy.
+[ 68.26 ->  68.68] Fine.
+[ 69.80 ->  72.08] Please make sure someone actually calls me.
+[ 73.18 ->  74.10] I will note that.
+[ 75.12 ->  76.72] Thank you for calling Lanesur.
+[ 77.48 ->  78.08] Goodbye.

@@ -1,0 +1,29 @@
+--- page 1 ---
+SIU case summaries, November 2026
+Special Investigation Unit · Restricted: Claims Managers and the Head of Claims only (Motor Claims Manual 10.3)
+Fictional document created for the RAGnarök hackathon. LaneSure General Insurance is not a real company.
+CL-26-0005252
+Policyholder Vivaan Deshpande
+Vehicle Tata Nexon MH11UZ6981
+City Satara
+Findings Photographs of the rear door show rust and paint fade that cannot follow a collision on 11
+September 2026. The pre-inspection photographs taken when the policy started on 29 January
+2026 already show the same dent.
+Conclusion Pre-existing damage presented as a new loss.
+Recommendation Repudiate the claim. Refer to the Claims Manager for the rejection letter.
+CL-26-0004832
+Policyholder (see claim file)
+Vehicle (see claim file)
+City Bengaluru
+Findings The claim arrived within 30 days of the policy start, which raised the flag. Photographs, invoices
+and the garage's records are consistent with the reported collision.
+Conclusion No evidence of fraud.
+Recommendation Pay as assessed.
+CL-26-0004552
+Policyholder (see claim file)
+Vehicle (see claim file)
+City Mumbai
+Findings Three claims on the same vehicle in one policy year. Each loss is supported by a police report and
+photographs.
+Conclusion No evidence of fraud.
+Recommendation Pay as assessed. Monitor the next claim on this vehicle.

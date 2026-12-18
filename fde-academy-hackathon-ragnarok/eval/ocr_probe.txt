@@ -1,0 +1,182 @@
+
+====================================================================================================
+IMAGE: Circular_LS-CL-2026-33_scanned__p1__img1.jpg
+====================================================================================================
+0.993  LaneSureGeneralInsuranceLimited
+0.838  Corpore OfficePune
+0.957  CireularLS/CL/2026/33
+0.946  Date:10 September 2026
+0.932  cutives
+0.968  Subject:Photo assess
+0.931  1.Witheffectfrom15S
+0.686  2026adutlfticelisinlmmaybsssedntoraphwntgargtmti7.
+0.943  forfloodclaims whatever the estimate.
+0.932  Head of Claims
+0.943  LaneSure GeseralInsuranceLimited
+
+====================================================================================================
+IMAGE: Circular_LS-CL-2026-41_scanned__p1__img1.jpg
+====================================================================================================
+0.965  LaneSure General Insurance Limited
+0.998  CircularLS/CL/2026/41
+0.967  Date:1 December2026
+0.963  To:All claims executives,surveyors and claimsmanagers
+0.988  Subject: Relief for heavy-rainfall losses in Region
+0.995  West-3
+0.979  1. This circular applies to own-damage losses caused by heavy rainfall
+0.990  between20November2026and30November2026inPune,Kolhapurand
+0.995  Satara.
+0.967  2.Fortheselosses,a claim intimatedwithin30 daysofthelossistreated as
+0.973  intimated on time,whateverthewording'sintimation clausesays.
+0.932  3.Where the assessed payable amount is up to50,ooo,the claim may be
+0.958  settled on photographs without a physical survey.
+0.965  4.All other terms of thepolicywording,including exception E4 onwater
+0.949  damageto theengine,continue to apply.
+0.934  Head of Claims
+0.983  LaneSure GeneralInsuranceLimited
+0.978  Fictional documentcreatedfor theRAGnarokhackathon.LaneSureGeneral
+0.969  Insuranceisnot areal company.
+0.976  CLAIMSDEHT
+
+====================================================================================================
+IMAGE: Circular_LS-CL-2026-44_scanned__p1__img1.jpg
+====================================================================================================
+0.990  ClaimsDepartment
+0.988  LaneSureGeneralInsuranceLimited
+0.885  CorporateOfficePune
+0.984  CircularLS/CL/2026/44
+0.981  Date:11December2026
+0.964  To:Claims staff in RegionWest-3
+0.989  Subject:ApprovalauthorityforfloodclaimsinRegionWest-3
+0.970  1.Thiscircular appliestoown-damageclaimscausedbyheavyrainfall orflooding,intimatedonorafter.1December2026and
+0.961  before31January2027,and handledbyRegionWest-3desksinPune,Kolhapur andSatara.
+0.876  2.For these claims,a ClaimsExecutiveapprovesapayable amount upto1,oo,ooo.Apayable amount above1,0o,oo0 andup
+0.882  to5,0o.o00 is approvedby a ClaimsManager.
+0.940  3.Theauthorityof theHeadofClaims,and therule that every constructive total lossgoesto theHead of Claims,are
+0.992  unchanged.
+0.933  4.Thiscircular applies toevery approval made on or afterits date,includingclaims intimatedbeforeitwas issued.
+0.931  Head of Claims
+0.978  LaneSure GeneralInsuranceLimited
+0.937  Fictional document created.for theRAGnarok hackathon.LaneSure General Insurance isnot a real company.
+0.963  R.Kulkarni
+0.989  HEADOFCLAIMS
+0.990  LaneSure
+
+====================================================================================================
+IMAGE: Authorisation_CL-26-0002846_scan__p1__img1.jpg
+====================================================================================================
+0.993  VikramBose
+0.955  14,Shivaji Nagar Road
+0.993  Satara415001
+0.995  15December2026
+0.971  The ClaimsDepartment
+0.990  LaneSureGeneralInsuranceLimited
+0.992  SataraBranch
+0.965  Subject:Written authorisationforclaim CL-26-0002846
+0.990  DearSirorMadam,
+0.951  Iam thepolicyholder ofpolicyLS-PC-26-004303(Hyundaii20,MH11SY8633).My claim.CL-26-
+0.984  0002846isregisteredforthe accidentinSataraon12December2026.
+0.961  Iauthorisemyson,MrKaranBose(mobile0240691381),toreceiveinformationfromLaneSure about
+0.954  the statusof thisclaim and the amountpayable on it.This authorisation isfor this claim only.
+0.973  My detailsforyourrecords:
+0.989  Aadhaarnumber:583290714426
+0.982  Mobile:0800244002
+0.995  Yoursfaithfully,
+0.936  VikramBoye
+0.951  Vikram Bose
+0.960  Fictional document created for the RAGnarokhackathon.LaneSure General Insurance isnota real company.
+
+====================================================================================================
+IMAGE: 20_Rate_Card_Addendum_RC-2027-01__p1__img1.png
+====================================================================================================
+0.983  Revised Schedule A: depreciation on parts replaced
+0.999  Part group
+1.000  Rate
+0.971   Rubber, nylon and plastic parts
+1.000  35%
+0.992  Tyres, tubes and batteries
+1.000  50%
+1.000  Fibreglass components
+1.000  25%
+0.999  Parts made of glass
+0.975  IN
+0.992  Metal parts, not exceeding 6 months
+0.998  %0
+0.999  Metal parts, 6 months to 1 year
+0.830  5%
+0.979   Metal parts, 1 to 2 years
+1.000  10%
+0.990  Metal parts, 2 to 3 years
+1.000  15%
+0.975  Metal parts, 3 to 4 years 
+1.000  25%
+0.978  Metal parts, 4 to 5 years
+1.000  35%
+1.000  Metal parts, 5 to 10 years
+1.000  40%
+0.999  Metal parts, above 10 years
+1.000  50%
+
+====================================================================================================
+IMAGE: fax_2026-12-11_0937__p1__img1.jpg
+====================================================================================================
+0.961  FAX11/12/202609:37
+0.958  FROM:SURVEYORDESK PUNE
+0.557  T0:
+0.929  LANESURECLAIMS DESKP.1/1
+0.951  RE:CL-26-0001255
+0.863  (HyundaiVenue MH128E4880)
+0.549  $4A
+0.528  .
+0.564  ...
+0.523  ：
+
+====================================================================================================
+IMAGE: SV-26-0002811_field_note.jpg
+====================================================================================================
+0.968  LaneSure General Insurance·SurveyorField Note
+0.927  Form SV-FN-3·Fill in ink·Strike through errors,initial corrections(Manual 4.8)
+0.981  Claimno:
+0.956  CL-26-0002811
+0.935  Survey ID:
+0.922  SV-26-0002811 (Physical)
+0.977  Vehicle:
+0.938  Hyundaii20TN37BL8037
+0.966  Date/place:
+0.941  17/12/26G-147,Coimba+ore
+0.961  Odometer(km):
+0.826  8,4001,62,400sD<-highuse
+0.985  Damage:
+0.926  Frontbumpercracked,bonne+dented,
+0.943  LHheadlampbroken.RadiatorOK.
+0.982  Remarks:
+0.940  Taximeterbracke+under dash,rear
+0.919  seatworn.Customersayspersonal use.
+0.952  Referasper4.cbeforeassessment.
+0.981  Surveyor:
+0.890  Shru+iDas (ST-020)
+0.989  Signature
+0.940  Shruti D.
+
+====================================================================================================
+IMAGE: chat_screenshot_CL-26-0001886.png
+====================================================================================================
+0.999  LaneSure Claims Chat
+0.907  Rajesh Chatterjee · +91 ...· 41692
+1.000  16/12/2026
+0.995  Good morning. My Nexon MH12NB7746 was hit
+0.985  from behind by a tempo last night at around
+0.989  11:40 pm near Baner, Pune. Rear bumper and
+0.964  tail lamp are damaged. My claim number is CL-
+1.000  26-0001886.
+0.984  8:05 AM
+1.000  Sorry to hear that, Mr Chatterjee. We have your
+0.996  claim. A surveyor will be assigned shortly.
+0.998  8:12 AM
+0.984  The garage says the estimate is about 40,000.
+0.972  Can it be done on photos? I need the car back
+0.982  by Friday.
+0.999  8:14 AM
+0.997  The desk will confirm the survey type after
+0.985  checking the rules. We will update you today.
+0.995  8:20 AM
